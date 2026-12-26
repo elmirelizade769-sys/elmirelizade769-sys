@@ -1,0 +1,20 @@
+# Elmir Əlizadə
+
+**Business Analytics · Supply Chain Management · Decision Support**
+
+I work with retail and transport data to understand what drives costs, delivery performance and inventory turnover. My academic background is in logistics and transport risk management. I am currently pursuing a doctorate in Business Administration.
+
+## [Explore my interactive portfolio ↗](https://elmirelizade769-sys.github.io/elmir-elizade/)
+
+Eight dashboards in Azerbaijani with 24 indicators and adjustable scenarios. All examples use illustrative data.
+
+| Business question | Dashboard |
+| --- | --- |
+| How many more orders must arrive in full and on time to reach 98% OTIF? | Supply chain |
+| How does a discount affect gross margin at constant volume? | Sales |
+| How much time could a 10% productivity gain save? | Operations |
+| What happens to monthly turnover when average inventory falls? | Inventory |
+
+**Tools I use** · Power BI · DAX · SQL · Excel · 1C 8.3
+
+[View the project and calculation notes](https://github.com/elmirelizade769-sys/elmir-elizade)
