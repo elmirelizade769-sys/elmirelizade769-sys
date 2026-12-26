@@ -13,6 +13,16 @@ Eight dashboards in Azerbaijani with 24 indicators and adjustable scenarios. All
 | How much time could a 10% productivity gain save? | Operations |
 | What happens to monthly turnover when average inventory falls? | Inventory |
 
+## [SAP MM / FI · Procurement simulation](https://elmirelizade769-sys.github.io/elmir-elizade/#reports)
+
+I matched purchase orders, goods receipts and invoices across 120 simulated orders. **17 invoices** need review, with a net difference of **AZN 1,222**. The simulation uses fictional data and runs independently of SAP.
+
+| Sample report | What to try |
+| --- | --- |
+| [Excel workbook ↓](https://elmirelizade769-sys.github.io/elmir-elizade/SAP-Procurement.xlsx) | Filter exceptions and correct the quantity and price for PO-0001. |
+| [Power BI project ↓](https://elmirelizade769-sys.github.io/elmir-elizade/Procurement-PowerBI.zip) | Extract the ZIP, open Procurement.pbip in Desktop and refresh the supplier and monthly views. |
+| [Interactive SAP workflow ↗](https://elmirelizade769-sys.github.io/elmir-elizade/#reports) | Adjust invoice values and compare them with the receipt. |
+
 **Tools** &nbsp; `Power BI` &nbsp; `DAX` &nbsp; `SQL` &nbsp; `Excel` &nbsp; `1C 8.3`
 
 [View the project and calculation notes](https://github.com/elmirelizade769-sys/elmir-elizade)
