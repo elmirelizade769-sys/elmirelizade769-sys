@@ -1,6 +1,4 @@
-# Elmir Əlizadə
-
-**Business Analytics · Supply Chain Management · Decision Support**
+![Elmir Əlizadə • Business Analytics | Supply Chain & Logistics](./analytics.svg)
 
 I work with retail and transport data to understand what drives costs, delivery performance and inventory turnover. My academic background is in logistics and transport risk management. I am currently pursuing a doctorate in Business Administration.
 
@@ -15,6 +13,6 @@ Eight dashboards in Azerbaijani with 24 indicators and adjustable scenarios. All
 | How much time could a 10% productivity gain save? | Operations |
 | What happens to monthly turnover when average inventory falls? | Inventory |
 
-**Tools I use** · Power BI · DAX · SQL · Excel · 1C 8.3
+**Tools** &nbsp; `Power BI` &nbsp; `DAX` &nbsp; `SQL` &nbsp; `Excel` &nbsp; `1C 8.3`
 
 [View the project and calculation notes](https://github.com/elmirelizade769-sys/elmir-elizade)
